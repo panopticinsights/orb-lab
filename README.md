@@ -28,3 +28,18 @@ python3 -m http.server 8000
 ## Страница продукта Orb AA zero
 
 Откройте `orbaazero.html` или перейдите к ней из портфеля. Страница описывает агрокрыло для мониторинга полей и точного земледелия: характеристики, аналитику, конфигурацию и экономику вылета. Векторная иллюстрация крыла лежит в `assets/orbaazero-wing.svg`, перевод и интерактивные карточки — в `orbaazero.js`.
+
+## Аналитика
+
+На всех HTML-страницах сайта в `<head>` подключён код Google Tag Manager / Google Analytics (`GTM-5799B7PC`):
+
+```html
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-5799B7PC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+```
+
+При добавлении новых страниц этот код нужно размещать в `<head>` до подключения стилей.
