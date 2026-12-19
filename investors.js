@@ -4,6 +4,7 @@ const copy = {
     crumb:"Инвесторам",heroKicker:"ИНВЕСТИЦИИ",heroTitle:"Инвестируйте в технологии,<br>которые доходят до <em>поля.</em>",
     heroLead:"ORB LAB объединяет исследование рынка, инженерную разработку и проверку экономики. Мы входим в проекты на ранней стадии, снижаем технический риск и доводим решения до пилота — вместе с партнёром.",
     heroCta:"Обсудить инвестицию",heroSecondary:"Форматы участия",
+    footNote:"Партнёрство и инвестиции",
     s1num:"4",s1label:"направления исследований",s2num:"полный цикл",s2label:"от гипотезы до пилотного запуска",s3num:"готовые",s3label:"продуктовые концепции в портфеле",s4num:"гибкий",s4label:"формат входа в проект",
     advKicker:"ПОЧЕМУ ORB LAB",advTitle:"Преимущества работы с лабораторией",advIntro:"Мы не продаём презентации — мы проверяем гипотезы, считаем экономику и собираем рабочие прототипы.",
     a1title:"Проверка до больших вложений",a1text:"Исследование рынка, технический прототип и пилот позволяют проверить спрос и экономику до масштабных инвестиций.",
@@ -28,6 +29,7 @@ const copy = {
     crumb:"For investors",heroKicker:"INVESTMENT",heroTitle:"Invest in technology<br>that reaches the <em>field.</em>",
     heroLead:"ORB LAB combines market research, engineering development and economic validation. We join projects early, reduce technical risk and take solutions to a pilot — together with a partner.",
     heroCta:"Discuss an investment",heroSecondary:"Investment formats",
+    footNote:"Partnership and investment",
     s1num:"4",s1label:"research areas",s2num:"full cycle",s2label:"from hypothesis to pilot launch",s3num:"ready",s3label:"product concepts in the portfolio",s4num:"flexible",s4label:"entry format for a project",
     advKicker:"WHY ORB LAB",advTitle:"Advantages of working with the lab",advIntro:"We don't sell slide decks — we test hypotheses, calculate economics and build working prototypes.",
     a1title:"Validation before big spend",a1text:"Market research, a technical prototype and a pilot validate demand and economics before large-scale investment.",
@@ -52,6 +54,7 @@ const copy = {
     crumb:"Para investidores",heroKicker:"INVESTIMENTO",heroTitle:"Invista em tecnologia<br>que chega ao <em>campo.</em>",
     heroLead:"A ORB LAB combina pesquisa de mercado, desenvolvimento de engenharia e validação econômica. Entramos nos projetos cedo, reduzimos o risco técnico e levamos as soluções a um piloto — junto com o parceiro.",
     heroCta:"Discutir um investimento",heroSecondary:"Formatos de participação",
+    footNote:"Parceria e investimento",
     s1num:"4",s1label:"áreas de pesquisa",s2num:"ciclo completo",s2label:"da hipótese ao lançamento do piloto",s3num:"prontas",s3label:"conceitos de produto no portfólio",s4num:"flexível",s4label:"formato de entrada no projeto",
     advKicker:"POR QUE A ORB LAB",advTitle:"Vantagens de trabalhar com o laboratório",advIntro:"Não vendemos apresentações — testamos hipóteses, calculamos a economia e construímos protótipos funcionais.",
     a1title:"Validação antes de grandes aportes",a1text:"Pesquisa de mercado, protótipo técnico e piloto validam demanda e economia antes de investimentos maiores.",
@@ -76,6 +79,7 @@ const copy = {
     crumb:"Para inversores",heroKicker:"INVERSIÓN",heroTitle:"Invierta en tecnología<br>que llega al <em>campo.</em>",
     heroLead:"ORB LAB combina investigación de mercado, desarrollo de ingeniería y validación económica. Entramos pronto en los proyectos, reducimos el riesgo técnico y llevamos las soluciones a un piloto — junto con el socio.",
     heroCta:"Hablar de una inversión",heroSecondary:"Formatos de participación",
+    footNote:"Alianza e inversión",
     s1num:"4",s1label:"áreas de investigación",s2num:"ciclo completo",s2label:"de la hipótesis al lanzamiento del piloto",s3num:"listos",s3label:"conceptos de producto en el portafolio",s4num:"flexible",s4label:"formato de entrada al proyecto",
     advKicker:"POR QUÉ ORB LAB",advTitle:"Ventajas de trabajar con el laboratorio",advIntro:"No vendemos presentaciones — probamos hipótesis, calculamos la economía y construimos prototipos funcionales.",
     a1title:"Validación antes de grandes inversiones",a1text:"La investigación de mercado, un prototipo técnico y un piloto validan la demanda y la economía antes de invertir a gran escala.",
@@ -100,6 +104,7 @@ const copy = {
     crumb:"Für Investoren",heroKicker:"INVESTITION",heroTitle:"Investieren Sie in Technologie,<br>die im <em>Feld</em> ankommt.",
     heroLead:"ORB LAB verbindet Marktforschung, technische Entwicklung und wirtschaftliche Validierung. Wir steigen früh ein, senken das technische Risiko und führen Lösungen gemeinsam mit einem Partner bis zum Piloten.",
     heroCta:"Investition besprechen",heroSecondary:"Beteiligungsformate",
+    footNote:"Partnerschaft und Investition",
     s1num:"4",s1label:"Forschungsbereiche",s2num:"voller Zyklus",s2label:"von der Hypothese bis zum Pilotstart",s3num:"fertige",s3label:"Produktkonzepte im Portfolio",s4num:"flexibler",s4label:"Einstieg in ein Projekt",
     advKicker:"WARUM ORB LAB",advTitle:"Vorteile der Zusammenarbeit mit dem Labor",advIntro:"Wir verkaufen keine Folien — wir prüfen Hypothesen, rechnen die Wirtschaftlichkeit und bauen funktionierende Prototypen.",
     a1title:"Validierung vor großen Investitionen",a1text:"Marktforschung, technischer Prototyp und Pilot prüfen Nachfrage und Wirtschaftlichkeit vor großen Investitionen.",
@@ -124,6 +129,7 @@ const copy = {
     crumb:"Investisseurs",heroKicker:"INVESTISSEMENT",heroTitle:"Investissez dans une technologie<br>qui arrive jusqu'au <em>terrain.</em>",
     heroLead:"ORB LAB combine étude de marché, développement d'ingénierie et validation économique. Nous entrons tôt dans les projets, réduisons le risque technique et menons les solutions jusqu'au pilote — avec un partenaire.",
     heroCta:"Discuter d'un investissement",heroSecondary:"Formats de participation",
+    footNote:"Partenariat et investissement",
     s1num:"4",s1label:"domaines de recherche",s2num:"cycle complet",s2label:"de l'hypothèse au lancement du pilote",s3num:"prêts",s3label:"concepts produits dans le portefeuille",s4num:"format",s4label:"d'entrée flexible dans le projet",
     advKicker:"POURQUOI ORB LAB",advTitle:"Les avantages de travailler avec le laboratoire",advIntro:"Nous ne vendons pas des slides — nous testons des hypothèses, calculons l'économie et construisons des prototypes fonctionnels.",
     a1title:"Validation avant les gros investissements",a1text:"L'étude de marché, un prototype technique et un pilote valident la demande et l'économie avant des investissements majeurs.",
@@ -148,6 +154,7 @@ const copy = {
     crumb:"Інвесторам",heroKicker:"ІНВЕСТИЦІЇ",heroTitle:"Інвестуйте в технології,<br>що доходять до <em>поля.</em>",
     heroLead:"ORB LAB поєднує дослідження ринку, інженерну розробку та перевірку економіки. Ми входимо в проєкти на ранній стадії, знижуємо технічний ризик і доводимо рішення до пілоту — разом із партнером.",
     heroCta:"Обговорити інвестицію",heroSecondary:"Формати участі",
+    footNote:"Партнерство та інвестиції",
     s1num:"4",s1label:"напрями досліджень",s2num:"повний цикл",s2label:"від гіпотези до пілотного запуску",s3num:"готові",s3label:"продуктові концепції в портфелі",s4num:"гнучкий",s4label:"формат входу в проєкт",
     advKicker:"ЧОМУ ORB LAB",advTitle:"Переваги роботи з лабораторією",advIntro:"Ми не продаємо презентації — ми перевіряємо гіпотези, рахуємо економіку та збираємо робочі прототипи.",
     a1title:"Перевірка до великих вкладень",a1text:"Дослідження ринку, технічний прототип і пілот дозволяють перевірити попит та економіку до масштабних інвестицій.",
@@ -170,6 +177,25 @@ const copy = {
 };
 
 let language = window.ORBLang ? window.ORBLang.initial : "ru";
+let topic = "a1";
+const cards = [...document.querySelectorAll(".topic-card")];
+function updateDetail() {
+  const c = copy[language] || copy.ru;
+  const title = c[topic + "title"] || "";
+  const text = c[topic + "text"] || "";
+  document.querySelector("#detail-title").textContent = title;
+  const detail = document.querySelector("#detail-text");
+  const p = document.createElement("p");
+  p.className = "detail-lead";
+  p.textContent = text;
+  detail.replaceChildren(p);
+  cards.forEach(card => {
+    const active = card.dataset.topic === topic;
+    card.classList.toggle("active", active);
+    card.setAttribute("aria-pressed", String(active));
+  });
+}
+cards.forEach(card => card.addEventListener("click", () => { topic = card.dataset.topic; updateDetail(); }));
 function applyText() {
   const c = copy[language] || copy.ru;
   document.documentElement.lang = language;
@@ -178,6 +204,7 @@ function applyText() {
     if (v === undefined) return;
     if (v.indexOf("<") !== -1) el.innerHTML = v; else el.textContent = v;
   });
+  updateDetail();
 }
 const languageButton = document.querySelector("#product-language");
 if (window.ORBLang) window.ORBLang.mount(languageButton, lang => { language = lang; applyText(); }, language);

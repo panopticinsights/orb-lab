@@ -4,12 +4,13 @@ const copy = {
     crumb:"Клиентам",heroKicker:"ДЛЯ БИЗНЕСА",heroTitle:"Готовые продукты.<br>Меньше R&D, <em>быстрее запуск.</em>",
     heroLead:"Берите проверенную продуктовую основу из портфеля ORB LAB, адаптируйте под свою задачу и выходите на пилот быстрее, чем при разработке с нуля. Мы берём на себя исследование, инженерию и проверку экономики.",
     heroCta:"Подобрать решение",heroSecondary:"Смотреть продукты",
+    footNote:"Продукты для вашего бизнеса",
     s1num:"ниже",s1label:"затраты на разработку и R&D",s2num:"быстрее",s2label:"выход на пилот и рынок",s3num:"проверено",s3label:"экономика и сценарии применения",s4num:"под задачу",s4label:"адаптация под ваш рынок и процессы",
     benKicker:"ПРЕИМУЩЕСТВА",benTitle:"Зачем работать с портфельными продуктами",benIntro:"Вы получаете не идею, а проработанную основу: концепцию, инженерию, экономику и план пилота.",
     b1title:"Меньше затрат на R&D",b1text:"Исследование, прототипирование и первичная проверка уже сделаны. Вы оплачиваете адаптацию и внедрение, а не весь цикл разработки с нуля.",
     b2title:"Быстрый выход на рынок",b2text:"Готовая продуктовая база сокращает путь от задачи до пилота. Вы быстрее получаете рабочее решение и обратную связь от реальной эксплуатации.",
     b3title:"Проверенная экономика",b3text:"Для каждого продукта мы считаем себестоимость, сценарии окупаемости и метрики пилота — чтобы решение принималось на цифрах.",
-    b4title:"Адаптация под вашу задачу",b4text:"Настраиваем конфигурацию, интеграцию и сценарий применения под ваш объект, процесс или рынок.",
+    b4title:"Адаптация и поддержка",b4text:"Настраиваем конфигурацию, интеграцию и сценарий применения под ваш объект, процесс или рынок. Команда ORB LAB сопровождает пилот, собирает обратную связь и заранее фиксирует ограничения и критерии успеха — без сюрпризов после запуска.",
     b5title:"Техническая команда в проекте",b5text:"Команда ORB LAB сопровождает пилот, собирает обратную связь и дорабатывает продукт по результатам реального использования.",
     b6title:"Понятные риски",b6text:"Мы заранее фиксируем ограничения, условия эксплуатации и критерии успеха пилота — без сюрпризов после запуска.",
     prdKicker:"ПОРТФЕЛЬ",prdTitle:"Продукты, которые можно взять за основу",prdIntro:"Выберите решение и обсудите с нами адаптацию под ваш рынок и задачу.",
@@ -30,12 +31,13 @@ const copy = {
     crumb:"For clients",heroKicker:"FOR BUSINESS",heroTitle:"Ready-made products.<br>Less R&D, <em>faster launch.</em>",
     heroLead:"Take a proven product base from the ORB LAB portfolio, adapt it to your task and reach a pilot faster than building from scratch. We handle research, engineering and economic validation.",
     heroCta:"Find a solution",heroSecondary:"See products",
+    footNote:"Products for your business",
     s1num:"lower",s1label:"development and R&D costs",s2num:"faster",s2label:"path to pilot and market",s3num:"validated",s3label:"economics and use cases",s4num:"tailored",s4label:"adaptation to your market and processes",
     benKicker:"BENEFITS",benTitle:"Why work with portfolio products",benIntro:"You get not an idea, but a worked-through base: concept, engineering, economics and a pilot plan.",
     b1title:"Lower R&D costs",b1text:"Research, prototyping and initial validation are already done. You pay for adaptation and deployment, not the whole development cycle from scratch.",
     b2title:"Faster time to market",b2text:"A ready product base shortens the path from task to pilot. You get a working solution and real-world feedback sooner.",
     b3title:"Validated economics",b3text:"For every product we calculate unit cost, payback scenarios and pilot metrics — so decisions are made on numbers.",
-    b4title:"Adapted to your task",b4text:"We configure the setup, integration and use case for your site, process or market.",
+    b4title:"Adaptation and support",b4text:"We configure the setup, integration and use case for your site, process or market. The ORB LAB team supports the pilot, collects feedback and defines constraints and success criteria up front — no surprises after launch.",
     b5title:"Technical team on the project",b5text:"The ORB LAB team supports the pilot, collects feedback and improves the product based on real use.",
     b6title:"Clear risks",b6text:"We define constraints, operating conditions and pilot success criteria up front — no surprises after launch.",
     prdKicker:"PORTFOLIO",prdTitle:"Products you can build on",prdIntro:"Choose a solution and discuss adaptation for your market and task with us.",
@@ -56,12 +58,13 @@ const copy = {
     crumb:"Para clientes",heroKicker:"PARA EMPRESAS",heroTitle:"Produtos prontos.<br>Menos P&D, <em>lançamento mais rápido.</em>",
     heroLead:"Use uma base de produto comprovada do portfólio ORB LAB, adapte à sua tarefa e chegue ao piloto mais rápido do que desenvolvendo do zero. Cuidamos da pesquisa, engenharia e validação econômica.",
     heroCta:"Encontrar uma solução",heroSecondary:"Ver produtos",
+    footNote:"Produtos para o seu negócio",
     s1num:"menores",s1label:"custos de desenvolvimento e P&D",s2num:"mais rápido",s2label:"caminho até o piloto e o mercado",s3num:"validada",s3label:"economia e cenários de uso",s4num:"sob medida",s4label:"adaptação ao seu mercado e processos",
     benKicker:"VANTAGENS",benTitle:"Por que trabalhar com produtos do portfólio",benIntro:"Você recebe não uma ideia, mas uma base trabalhada: conceito, engenharia, economia e plano de piloto.",
     b1title:"Menos custo de P&D",b1text:"Pesquisa, prototipagem e validação inicial já foram feitas. Você paga pela adaptação e implantação, não pelo ciclo inteiro do zero.",
     b2title:"Lançamento mais rápido",b2text:"Uma base de produto pronta encurta o caminho da tarefa ao piloto. Você obtém uma solução funcional e feedback real mais cedo.",
     b3title:"Economia validada",b3text:"Para cada produto calculamos custo unitário, cenários de retorno e métricas de piloto — para decidir com números.",
-    b4title:"Adaptação à sua tarefa",b4text:"Configuramos a solução, a integração e o cenário de uso para o seu objeto, processo ou mercado.",
+    b4title:"Adaptação e suporte",b4text:"Configuramos a solução, a integração e o cenário de uso para o seu objeto, processo ou mercado. A equipe ORB LAB acompanha o piloto, coleta feedback e define previamente restrições e critérios de sucesso — sem surpresas após o lançamento.",
     b5title:"Equipe técnica no projeto",b5text:"A equipe ORB LAB acompanha o piloto, coleta feedback e melhora o produto com base no uso real.",
     b6title:"Riscos claros",b6text:"Definimos previamente restrições, condições de operação e critérios de sucesso do piloto — sem surpresas após o lançamento.",
     prdKicker:"PORTFÓLIO",prdTitle:"Produtos que você pode usar como base",prdIntro:"Escolha uma solução e discuta conosco a adaptação ao seu mercado e tarefa.",
@@ -82,12 +85,13 @@ const copy = {
     crumb:"Para clientes",heroKicker:"PARA EMPRESAS",heroTitle:"Productos listos.<br>Menos I+D, <em>lanzamiento más rápido.</em>",
     heroLead:"Tome una base de producto probada del portafolio de ORB LAB, adáptela a su tarea y llegue al piloto más rápido que desarrollando desde cero. Nos encargamos de la investigación, la ingeniería y la validación económica.",
     heroCta:"Encontrar una solución",heroSecondary:"Ver productos",
+    footNote:"Productos para su negocio",
     s1num:"menos",s1label:"costes de desarrollo e I+D",s2num:"más rápido",s2label:"camino al piloto y al mercado",s3num:"validada",s3label:"economía y casos de uso",s4num:"a medida",s4label:"adaptación a su mercado y procesos",
     benKicker:"VENTAJAS",benTitle:"Por qué trabajar con productos del portafolio",benIntro:"Recibe no una idea, sino una base trabajada: concepto, ingeniería, economía y plan de piloto.",
     b1title:"Menos coste de I+D",b1text:"La investigación, el prototipado y la validación inicial ya están hechos. Usted paga la adaptación y el despliegue, no todo el ciclo desde cero.",
     b2title:"Salida rápida al mercado",b2text:"Una base de producto lista acorta el camino de la tarea al piloto. Obtiene antes una solución funcional y feedback real.",
     b3title:"Economía validada",b3text:"Para cada producto calculamos el coste unitario, escenarios de retorno y métricas de piloto — para decidir con números.",
-    b4title:"Adaptación a su tarea",b4text:"Configuramos la solución, la integración y el caso de uso para su instalación, proceso o mercado.",
+    b4title:"Adaptación y soporte",b4text:"Configuramos la solución, la integración y el caso de uso para su instalación, proceso o mercado. El equipo de ORB LAB acompaña el piloto, recoge feedback y define de antemano limitaciones y criterios de éxito — sin sorpresas tras el lanzamiento.",
     b5title:"Equipo técnico en el proyecto",b5text:"El equipo de ORB LAB acompaña el piloto, recoge feedback y mejora el producto según el uso real.",
     b6title:"Riesgos claros",b6text:"Definimos de antemano limitaciones, condiciones de operación y criterios de éxito del piloto — sin sorpresas tras el lanzamiento.",
     prdKicker:"PORTAFOLIO",prdTitle:"Productos que puede usar como base",prdIntro:"Elija una solución y hable con nosotros sobre la adaptación a su mercado y tarea.",
@@ -108,12 +112,13 @@ const copy = {
     crumb:"Für Kunden",heroKicker:"FÜR UNTERNEHMEN",heroTitle:"Fertige Produkte.<br>Weniger F&E, <em>schnellerer Start.</em>",
     heroLead:"Nutzen Sie eine erprobte Produktbasis aus dem ORB-LAB-Portfolio, passen Sie sie an Ihre Aufgabe an und erreichen Sie einen Piloten schneller als bei einer Entwicklung von Grund auf. Wir übernehmen Forschung, Engineering und Wirtschaftlichkeitsprüfung.",
     heroCta:"Lösung finden",heroSecondary:"Produkte ansehen",
+    footNote:"Produkte für Ihr Unternehmen",
     s1num:"weniger",s1label:"Entwicklungs- und F&E-Kosten",s2num:"schneller",s2label:"zum Piloten und auf den Markt",s3num:"geprüfte",s3label:"Wirtschaftlichkeit und Einsatzszenarien",s4num:"passend",s4label:"Anpassung an Ihren Markt und Ihre Prozesse",
     benKicker:"VORTEILE",benTitle:"Warum Portfolio-Produkte",benIntro:"Sie erhalten keine Idee, sondern eine ausgearbeitete Basis: Konzept, Engineering, Wirtschaftlichkeit und Pilotplan.",
     b1title:"Weniger F&E-Kosten",b1text:"Forschung, Prototyping und erste Validierung sind bereits erledigt. Sie zahlen für Anpassung und Einführung, nicht für den gesamten Zyklus von null.",
     b2title:"Schneller Markteintritt",b2text:"Eine fertige Produktbasis verkürzt den Weg von der Aufgabe zum Piloten. Sie erhalten schneller eine funktionierende Lösung und echtes Feedback.",
     b3title:"Geprüfte Wirtschaftlichkeit",b3text:"Für jedes Produkt berechnen wir Stückkosten, Amortisationsszenarien und Pilotkennzahlen — damit Entscheidungen auf Zahlen basieren.",
-    b4title:"Anpassung an Ihre Aufgabe",b4text:"Wir konfigurieren Lösung, Integration und Einsatzszenario für Ihr Objekt, Ihren Prozess oder Markt.",
+    b4title:"Anpassung und Begleitung",b4text:"Wir konfigurieren Lösung, Integration und Einsatzszenario für Ihr Objekt, Ihren Prozess oder Markt. Das ORB-LAB-Team begleitet den Piloten, sammelt Feedback und definiert vorab Einschränkungen und Erfolgskriterien — ohne Überraschungen nach dem Start.",
     b5title:"Technisches Team im Projekt",b5text:"Das ORB-LAB-Team begleitet den Piloten, sammelt Feedback und verbessert das Produkt auf Basis realer Nutzung.",
     b6title:"Klare Risiken",b6text:"Wir definieren vorab Einschränkungen, Betriebsbedingungen und Erfolgskriterien des Piloten — ohne Überraschungen nach dem Start.",
     prdKicker:"PORTFOLIO",prdTitle:"Produkte als Basis",prdIntro:"Wählen Sie eine Lösung und besprechen Sie mit uns die Anpassung an Ihren Markt und Ihre Aufgabe.",
@@ -134,12 +139,13 @@ const copy = {
     crumb:"Pour les clients",heroKicker:"POUR L'ENTREPRISE",heroTitle:"Des produits prêts.<br>Moins de R&D, <em>lancement plus rapide.</em>",
     heroLead:"Appuyez-vous sur une base produit éprouvée du portefeuille ORB LAB, adaptez-la à votre besoin et atteignez le pilote plus vite qu'en partant de zéro. Nous prenons en charge la recherche, l'ingénierie et la validation économique.",
     heroCta:"Trouver une solution",heroSecondary:"Voir les produits",
+    footNote:"Des produits pour votre entreprise",
     s1num:"moins",s1label:"de coûts de développement et de R&D",s2num:"plus vite",s2label:"vers le pilote et le marché",s3num:"validée",s3label:"économie et cas d'usage",s4num:"sur mesure",s4label:"adaptation à votre marché et vos processus",
     benKicker:"AVANTAGES",benTitle:"Pourquoi travailler avec les produits du portefeuille",benIntro:"Vous obtenez non pas une idée, mais une base travaillée : concept, ingénierie, économie et plan de pilote.",
     b1title:"Moins de coûts R&D",b1text:"La recherche, le prototypage et la validation initiale sont déjà faits. Vous payez l'adaptation et le déploiement, pas tout le cycle depuis zéro.",
     b2title:"Mise sur le marché plus rapide",b2text:"Une base produit prête raccourcit le chemin de la demande au pilote. Vous obtenez plus vite une solution fonctionnelle et un retour réel.",
     b3title:"Économie validée",b3text:"Pour chaque produit nous calculons le coût unitaire, les scénarios de retour et les métriques du pilote — pour décider sur des chiffres.",
-    b4title:"Adaptation à votre besoin",b4text:"Nous configurons la solution, l'intégration et le cas d'usage pour votre site, votre processus ou votre marché.",
+    b4title:"Adaptation et accompagnement",b4text:"Nous configurons la solution, l'intégration et le cas d'usage pour votre site, votre processus ou votre marché. L'équipe ORB LAB accompagne le pilote, recueille les retours et définit à l'avance les contraintes et les critères de succès — sans surprise après le lancement.",
     b5title:"Équipe technique sur le projet",b5text:"L'équipe ORB LAB accompagne le pilote, recueille les retours et améliore le produit à partir de l'usage réel.",
     b6title:"Risques clairs",b6text:"Nous définissons à l'avance les contraintes, les conditions d'exploitation et les critères de succès du pilote — sans surprise après le lancement.",
     prdKicker:"PORTEFEUILLE",prdTitle:"Des produits sur lesquels s'appuyer",prdIntro:"Choisissez une solution et discutez avec nous de son adaptation à votre marché et à votre besoin.",
@@ -160,12 +166,13 @@ const copy = {
     crumb:"Клієнтам",heroKicker:"ДЛЯ БІЗНЕСУ",heroTitle:"Готові продукти.<br>Менше R&D, <em>швидший запуск.</em>",
     heroLead:"Беріть перевірену продуктову основу з портфеля ORB LAB, адаптуйте під своє завдання та виходьте на пілот швидше, ніж при розробці з нуля. Ми беремо на себе дослідження, інженерію та перевірку економіки.",
     heroCta:"Підібрати рішення",heroSecondary:"Дивитися продукти",
+    footNote:"Продукти для вашого бізнесу",
     s1num:"нижчі",s1label:"витрати на розробку та R&D",s2num:"швидше",s2label:"вихід на пілот і ринок",s3num:"перевірено",s3label:"економіка та сценарії застосування",s4num:"під задачу",s4label:"адаптація під ваш ринок і процеси",
     benKicker:"ПЕРЕВАГИ",benTitle:"Навіщо працювати з портфельними продуктами",benIntro:"Ви отримуєте не ідею, а опрацьовану основу: концепцію, інженерію, економіку та план пілоту.",
     b1title:"Менше витрат на R&D",b1text:"Дослідження, прототипування та первинна перевірка вже зроблені. Ви оплачуєте адаптацію та впровадження, а не весь цикл розробки з нуля.",
     b2title:"Швидкий вихід на ринок",b2text:"Готова продуктова база скорочує шлях від задачі до пілоту. Ви швидше отримуєте робоче рішення та зворотний зв'язок від реальної експлуатації.",
     b3title:"Перевірена економіка",b3text:"Для кожного продукту ми рахуємо собівартість, сценарії окупності та метрики пілоту — щоб рішення приймалося за цифрами.",
-    b4title:"Адаптація під ваше завдання",b4text:"Налаштовуємо конфігурацію, інтеграцію та сценарій застосування під ваш об'єкт, процес або ринок.",
+    b4title:"Адаптація та підтримка",b4text:"Налаштовуємо конфігурацію, інтеграцію та сценарій застосування під ваш об'єкт, процес або ринок. Команда ORB LAB супроводжує пілот, збирає зворотний зв'язок і заздалегідь фіксує обмеження та критерії успіху — без сюрпризів після запуску.",
     b5title:"Технічна команда в проєкті",b5text:"Команда ORB LAB супроводжує пілот, збирає зворотний зв'язок і доопрацьовує продукт за результатами реального використання.",
     b6title:"Зрозумілі ризики",b6text:"Ми заздалегідь фіксуємо обмеження, умови експлуатації та критерії успіху пілоту — без сюрпризів після запуску.",
     prdKicker:"ПОРТФЕЛЬ",prdTitle:"Продукти, які можна взяти за основу",prdIntro:"Оберіть рішення та обговоріть з нами адаптацію під ваш ринок і задачу.",
@@ -184,6 +191,25 @@ const copy = {
 };
 
 let language = window.ORBLang ? window.ORBLang.initial : "ru";
+let topic = "b1";
+const cards = [...document.querySelectorAll(".topic-card")];
+function updateDetail() {
+  const c = copy[language] || copy.ru;
+  const title = c[topic + "title"] || "";
+  const text = c[topic + "text"] || "";
+  document.querySelector("#detail-title").textContent = title;
+  const detail = document.querySelector("#detail-text");
+  const p = document.createElement("p");
+  p.className = "detail-lead";
+  p.textContent = text;
+  detail.replaceChildren(p);
+  cards.forEach(card => {
+    const active = card.dataset.topic === topic;
+    card.classList.toggle("active", active);
+    card.setAttribute("aria-pressed", String(active));
+  });
+}
+cards.forEach(card => card.addEventListener("click", () => { topic = card.dataset.topic; updateDetail(); }));
 function applyText() {
   const c = copy[language] || copy.ru;
   document.documentElement.lang = language;
@@ -192,6 +218,7 @@ function applyText() {
     if (v === undefined) return;
     if (v.indexOf("<") !== -1) el.innerHTML = v; else el.textContent = v;
   });
+  updateDetail();
 }
 const languageButton = document.querySelector("#product-language");
 if (window.ORBLang) window.ORBLang.mount(languageButton, lang => { language = lang; applyText(); }, language);
