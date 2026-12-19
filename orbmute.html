@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#1e2b34">
+<meta name="description" content="MUTE — обзор систем РЭБ для руководителей и команд оценки рисков.">
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="product.css">
+<title>MUTE — ORB LAB</title>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner wrap">
+    <a class="brand" href="index.html"><img src="assets/mark.svg" alt=""><span>ORB <b>LAB</b></span></a>
+    <nav id="product-nav" aria-label="Навигация продукта">
+      <a href="#overview" data-t="navOverview">Обзор</a><a href="#benefits" data-t="navBenefits">Для бизнеса</a><a href="#conditions" data-t="navConditions">Условия применения</a>
+    </nav>
+    <div class="header-actions"><button class="language" id="product-language" aria-label="Switch to English">RU <span>⌄</span></button><a class="header-contact" href="index.html" data-t="back">К лаборатории</a></div>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="product-nav" aria-label="Меню"><span></span><span></span></button>
+  </div>
+</header>
+<main>
+<section class="hero product-hero" id="overview">
+  <div class="hero-grid" aria-hidden="true"></div>
+  <div class="wrap product-hero-inner">
+    <div class="hero-copy">
+      <div class="eyebrow hero-eyebrow"><i></i><span data-t="category">Портфель ORB LAB</span></div>
+      <h1><em>MUTE</em></h1>
+      <p class="product-subtitle" data-t="subtitle">Системы радиоэлектронной борьбы</p>
+      <p class="hero-description" data-t="intro">РЭБ — категория средств воздействия на радиоэлектронную обстановку. Для бизнеса рассмотрение таких проектов требует оценки задач, ограничений и ответственности.</p>
+      <div class="hero-actions"><a class="button primary" href="#benefits"><span data-t="explore">Преимущества</span><span aria-hidden="true">↗</span></a><a class="text-link" href="#conditions"><span data-t="conditionsLink">Условия применения</span><span aria-hidden="true">→</span></a></div>
+    </div>
+    <div class="blueprint-art orbit-viewer">
+      <div class="viewer-bar"><span>ORB LAB / 3D</span><span data-t="viewerLabel">Визуализация</span></div>
+      <svg class="orbit-stage" id="sceneSvg" viewBox="0 0 1400 840" preserveAspectRatio="xMidYMid meet" tabindex="0" role="group" aria-label="Интерактивная изометрическая схема MUTE.">
+        <defs>
+          <pattern id="hatch" width="8" height="8" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+            <line x1="0" y1="0" x2="0" y2="8" stroke="#1e293b" stroke-width=".6" stroke-opacity=".12"/>
+          </pattern>
+          <filter id="softShadow" x="-15%" y="-15%" width="130%" height="140%">
+            <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#0f172a" flood-opacity=".18"/>
+          </filter>
+        </defs>
+        <g id="worldGroup">
+          <g id="layer-frame" class="iso-node" data-id="frame"></g>
+          <g id="layer-bracket" class="iso-node" data-id="bracket"></g>
+          <g id="layer-modules"></g>
+          <g id="layer-cables" class="iso-node" data-id="cables"></g>
+          <g id="layer-psu" class="iso-node" data-id="psu"></g>
+        </g>
+      </svg>
+      <div class="viewer-controls">
+        <div class="viewer-buttons">
+          <button type="button" data-view="out" aria-label="Уменьшить">−</button>
+          <button type="button" data-view="in" aria-label="Увеличить">+</button>
+          <button type="button" data-view="reset" data-t="viewerReset">Сброс</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-foot wrap"><span>ORB LAB / MUTE</span><span data-t="concept">Обзор продукта</span></div>
+</section>
+<section class="section benefits" id="benefits">
+  <div class="wrap">
+    <div class="section-kicker"><span>01</span><i></i><span data-t="businessKicker">ДЛЯ БИЗНЕСА</span></div>
+    <div class="section-heading"><h2 data-t="businessTitle">Деловая оценка</h2><p data-t="businessIntro">Эффективность РЭБ для бизнеса складывается из защиты активов, снижения потерь и новых рыночных возможностей. Выберите карточку, чтобы узнать подробнее.</p></div>
+    <div class="topic-grid" role="group" aria-label="Темы оценки">
+      <button class="topic-card active" data-topic="risk" aria-pressed="true"><span class="topic-number">01 / 04</span><span class="topic-symbol" aria-hidden="true">◇</span><strong data-t="riskTitle">Защита активов и бесперебойность</strong></button>
+      <button class="topic-card" data-topic="compliance" aria-pressed="false"><span class="topic-number">02 / 04</span><span class="topic-symbol" aria-hidden="true">▧</span><strong data-t="complianceTitle">Экономическая эффективность</strong></button>
+      <button class="topic-card" data-topic="budget" aria-pressed="false"><span class="topic-number">03 / 04</span><span class="topic-symbol" aria-hidden="true">▥</span><strong data-t="budgetTitle">Быстрое внедрение и масштабирование</strong></button>
+      <button class="topic-card" data-topic="partners" aria-pressed="false"><span class="topic-number">04 / 04</span><span class="topic-symbol" aria-hidden="true">⌘</span><strong data-t="partnersTitle">Новые рынки и конкуренция</strong></button>
+    </div>
+    <div class="topic-detail" aria-live="polite"><div class="detail-marker" aria-hidden="true">↗</div><div><h3 id="detail-title"></h3><div id="detail-text"></div></div></div>
+  </div>
+</section>
+<section class="section about" id="conditions">
+  <div class="wrap about-inner">
+    <div><div class="section-kicker"><span>02</span><i></i><span data-t="conditionsKicker">УСЛОВИЯ</span></div><h2 data-t="conditionsTitle">Ответственное применение</h2></div>
+    <div><p data-t="conditionsText">РЭБ относится к чувствительной сфере. Допустимость проекта зависит от юрисдикции, разрешений и влияния на гражданскую связь. До любых решений необходима проверка профильными юристами и уполномоченными органами.</p></div>
+  </div>
+</section>
+</main>
+<footer><div class="wrap footer-inner"><a class="brand" href="index.html"><img src="assets/mark.svg" alt=""><span>ORB <b>LAB</b></span></a><a href="#overview" data-t="top">Наверх ↑</a></div></footer>
+<script src="product.js"></script>
+<script src="orbit-viewer.js"></script>
+<script src="mute-scene.js"></script>
+</body>
+</html>
