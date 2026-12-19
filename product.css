@@ -47,3 +47,11 @@
 .viewer-buttons button:hover{background:#e6c1ad;border-color:var(--terra)}
 @media(max-width:700px){.orbit-viewer{margin:24px 0}}
 @media(prefers-reduced-motion:reduce){.orbit-stage .iso-node{transition:none}}
+.wing-hero h1{font-size:clamp(40px,5vw,80px);white-space:nowrap}
+.wing-showcase{background:#efebe4}
+.wing-figure{margin:0;padding:10px 10px 4px;display:flex;align-items:center;justify-content:center}
+.wing-figure img{display:block;width:100%;height:auto;border-radius:4px}
+.wing-specs{justify-content:space-around;flex-wrap:wrap;gap:6px 14px;font-size:11px;font-weight:700;letter-spacing:.5px;text-transform:uppercase}
+.wing-specs span{white-space:nowrap}
+.wing-specs span:first-child{color:var(--terra)}
+@media(max-width:700px){.wing-hero h1{font-size:44px}.wing-showcase{margin:24px 0;max-width:480px;width:100%;justify-self:center}}
