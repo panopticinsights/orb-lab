@@ -24,6 +24,7 @@ const copy = {
     economicsNote:"Окупаемость рассчитывается по данным пилота: площадь, тариф, урожайность и затраты на внесение.",
     conditionsKicker:"УСЛОВИЯ",conditionsTitle:"Эксплуатация и пилот",
     conditionsText:"Orb AA zero предназначен для гражданского применения в сельском хозяйстве: мониторинга полей, аэрофотосъёмки и точного земледелия. Полёты выполняются с соблюдением местных авиационных правил, требований к подготовке оператора и разрешений. Технические и экономические показатели уточняются на пилотном этапе.",
+    contactKicker:"КОНТАКТ",contactTitle:"Обсудим вашу задачу?",contactText:"Напишите в Telegram — обсудим идею, исследовательскую задачу или совместный пилот.",write:"Написать в Telegram",
     top:"Наверх ↑"
   },
   en: {
@@ -51,6 +52,7 @@ const copy = {
     economicsNote:"Payback is calculated from pilot data: area, tariff, yield and application costs.",
     conditionsKicker:"CONDITIONS",conditionsTitle:"Operations and pilot",
     conditionsText:"Orb AA zero is intended for civilian agricultural use: field monitoring, aerial surveying and precision farming. Flights must comply with local aviation rules, operator training requirements and permits. Technical and economic figures are refined during the pilot stage.",
+    contactKicker:"CONTACT",contactTitle:"Have a challenge in mind?",contactText:"Message us on Telegram to discuss an idea, a research challenge or a joint pilot.",write:"Message on Telegram",
     top:"Back to top ↑"
   }
 };

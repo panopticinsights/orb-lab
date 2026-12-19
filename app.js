@@ -16,9 +16,8 @@ const translations = {
     p4kind:"Electronic warfare",p4:"Mute is an overview of electronic warfare systems and the key questions of business assessment. The product page covers the effectiveness and advantages of EW for business, asset protection and deployment economics. A separate section addresses responsible-use conditions, permits and protection of civilian communications. The material is intended for executives and teams evaluating the risks and prospects of such projects.",p4link:"Open product page →",
     aboutKicker:"THE LAB",aboutTitle:"From idea to validation",aboutText:"ORB LAB brings together market research, engineering design and economic assessment. We define the challenge, test assumptions and identify conditions for a pilot.",
     step1:"Research",step2:"Design",step3:"Pilot",contactKicker:"CONTACT",contactTitle:"Have a challenge in mind?",
-    contactText:"Share an idea, a research challenge or a proposal for a joint pilot.",write:"Write to us",
-    footer:"Technology laboratory",back:"Back to top ↑",formTitle:"Your message",name:"Name",email:"Email",message:"Your challenge",
-    formNote:"Copy your prepared message to share with the laboratory.",prepare:"Copy message",copied:"Message copied.",copyFailed:"Copy unavailable. Select and copy the message below."
+    contactText:"Message us on Telegram to discuss an idea, a research challenge or a joint pilot.",write:"Message on Telegram",
+    footer:"Technology laboratory",back:"Back to top ↑"
   },
   ru: {
     navDirections:"Направления",navProjects:"Проекты",navAbout:"О лаборатории",contact:"Связаться",
@@ -37,9 +36,8 @@ const translations = {
     p4kind:"Радиоэлектронная борьба",p4:"Mute — обзор категории систем радиоэлектронной борьбы и ключевых вопросов деловой оценки. На странице продукта разобраны эффективность и преимущества РЭБ для бизнеса, защита активов и экономика внедрения. Отдельный блок посвящён условиям ответственного применения, разрешениям и защите гражданской связи. Материал предназначен для руководителей и команд, которые оценивают риски и перспективы таких проектов.",p4link:"Открыть страницу продукта →",
     aboutKicker:"ЛАБОРАТОРИЯ",aboutTitle:"От идеи к проверке",aboutText:"ORB LAB объединяет исследование рынка, инженерное проектирование и оценку экономики. Мы разбираем задачу, проверяем допущения и определяем условия для пилота.",
     step1:"Исследование",step2:"Проектирование",step3:"Пилот",contactKicker:"КОНТАКТ",contactTitle:"Обсудим вашу задачу?",
-    contactText:"Предложите идею, исследовательскую задачу или совместный пилот.",write:"Написать нам",
-    footer:"Лаборатория технологий",back:"Наверх ↑",formTitle:"Ваше сообщение",name:"Имя",email:"Email",message:"Задача",
-    formNote:"Скопируйте подготовленное сообщение для передачи лаборатории.",prepare:"Скопировать сообщение",copied:"Сообщение скопировано.",copyFailed:"Скопируйте сообщение из поля ниже."
+    contactText:"Напишите в Telegram — обсудим идею, исследовательскую задачу или совместный пилот.",write:"Написать в Telegram",
+    footer:"Лаборатория технологий",back:"Наверх ↑"
   }
 };
 let currentLanguage = "ru";
@@ -69,28 +67,3 @@ menuButton.addEventListener("click", () => {
 });
 nav.querySelectorAll("a").forEach(a => a.addEventListener("click", closeMenu));
 document.addEventListener("keydown", e => { if(e.key === "Escape") closeMenu(); });
-const dialog = document.querySelector("#contact-dialog");
-document.querySelector("#open-contact").addEventListener("click", () => dialog.showModal());
-dialog.querySelector(".close").addEventListener("click", () => dialog.close());
-dialog.addEventListener("click", e => { if(e.target === dialog) dialog.close(); });
-document.querySelector("#contact-form").addEventListener("submit", async e => {
-  e.preventDefault();
-  const data = new FormData(e.currentTarget);
-  const message = `${data.get("name")} · ${data.get("email")}\n\n${data.get("message")}`;
-  const note = dialog.querySelector(".form-note");
-  try {
-    await navigator.clipboard.writeText(message);
-    note.textContent = translations[currentLanguage].copied;
-  } catch {
-    let output = dialog.querySelector(".copy-output");
-    if (!output) {
-      output = document.createElement("textarea");
-      output.className = "copy-output";
-      output.readOnly = true;
-      e.currentTarget.append(output);
-    }
-    output.value = message;
-    output.select();
-    note.textContent = translations[currentLanguage].copyFailed;
-  }
-});

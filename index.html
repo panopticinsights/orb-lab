@@ -83,22 +83,11 @@
 <section id="contact" class="section contact">
   <div class="wrap">
     <div class="section-kicker"><span>04</span><i></i><span data-i18n="contactKicker">КОНТАКТ</span></div>
-    <div class="contact-inner"><div><h2 data-i18n="contactTitle">Обсудим вашу задачу?</h2><p data-i18n="contactText">Предложите идею, исследовательскую задачу или совместный пилот.</p></div><button id="open-contact" class="button primary"><span data-i18n="write">Написать нам</span><span>↗</span></button></div>
+    <a class="contact-inner cta-link" href="https://t.me/orbtechlab" target="_blank" rel="noopener"><div><h2 data-i18n="contactTitle">Обсудим вашу задачу?</h2><p data-i18n="contactText">Напишите в Telegram — обсудим идею, исследовательскую задачу или совместный пилот.</p></div><span class="button primary"><span data-i18n="write">Написать в Telegram</span><span aria-hidden="true">↗</span></span></a>
   </div>
 </section>
 </main>
 <footer><div class="wrap footer-inner"><a class="brand" href="#top"><img src="assets/mark.svg" alt=""><span>ORB <b>LAB</b></span></a><span data-i18n="footer">Лаборатория технологий</span><a href="#top" data-i18n="back">Наверх ↑</a></div></footer>
-<dialog id="contact-dialog">
-  <form id="contact-form">
-    <button type="button" class="close" aria-label="Закрыть">×</button>
-    <h2 data-i18n="formTitle">Ваше сообщение</h2>
-    <label><span data-i18n="name">Имя</span><input name="name" required autocomplete="name"></label>
-    <label><span data-i18n="email">Email</span><input name="email" type="email" required autocomplete="email"></label>
-    <label><span data-i18n="message">Задача</span><textarea name="message" rows="4" required></textarea></label>
-    <p class="form-note" data-i18n="formNote">Откроется ваш почтовый клиент с подготовленным письмом.</p>
-    <button class="button primary" type="submit" data-i18n="prepare">Подготовить письмо</button>
-  </form>
-</dialog>
 <script src="app.js"></script>
 </body>
 </html>

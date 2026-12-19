@@ -17,7 +17,8 @@ const copy = {
     partnersText:"Компетенции в РЭБ открывают бизнесу доступ к растущему рынку защиты от БПЛА и сопутствующим услугам. Собственное решение усиливает позиции в тендерах, где заказчики предъявляют требования к защищённости объектов.",
     partnersBullets:["Выход на рынки anti-UAS-защиты гражданских объектов и критической инфраструктуры","Дифференциация в тендерах и крупных контрактах","Дополнительные сервисы: аудит защищённости, обучение персонала, сопровождение","Партнёрские программы с интеграторами и операторами безопасности"],
     partnersNote:"Допустимость и условия работы на каждом рынке определяются юрисдикцией и требованиями уполномоченных органов.",
-    conditionsKicker:"УСЛОВИЯ",conditionsTitle:"Ответственное применение",conditionsText:"РЭБ относится к чувствительной сфере. Допустимость проекта зависит от юрисдикции, разрешений и влияния на гражданскую связь. До любых решений необходима проверка профильными юристами и уполномоченными органами.",top:"Наверх ↑"
+    conditionsKicker:"УСЛОВИЯ",conditionsTitle:"Ответственное применение",conditionsText:"РЭБ относится к чувствительной сфере. Допустимость проекта зависит от юрисдикции, разрешений и влияния на гражданскую связь. До любых решений необходима проверка профильными юристами и уполномоченными органами.",top:"Наверх ↑",
+    contactKicker:"КОНТАКТ",contactTitle:"Обсудим вашу задачу?",contactText:"Напишите в Telegram — обсудим идею, исследовательскую задачу или совместный пилот.",write:"Написать в Telegram"
   },
   en: {
     viewerLabel:"Visualization",viewerReset:"Reset",navOverview:"Overview",navBenefits:"For business",navConditions:"Conditions",back:"Back to the lab",category:"ORB LAB portfolio",
@@ -37,7 +38,8 @@ const copy = {
     partnersText:"EW expertise gives a business access to the growing counter-UAS market and related services. An in-house solution strengthens bidding positions where customers demand protected facilities.",
     partnersBullets:["Entry into anti-UAS protection markets for civilian and critical infrastructure","Differentiation in tenders and large contracts","Additional services: security audit, staff training, support","Partner programmes with integrators and security operators"],
     partnersNote:"Permissibility and operating conditions in each market are set by jurisdiction and the requirements of competent authorities.",
-    conditionsKicker:"CONDITIONS",conditionsTitle:"Responsible consideration",conditionsText:"Electronic warfare is a sensitive field. Whether a project is permissible depends on jurisdiction, permissions and its impact on civilian communications. Review by qualified legal advisers and relevant authorities is essential before decisions are made.",top:"Back to top ↑"
+    conditionsKicker:"CONDITIONS",conditionsTitle:"Responsible consideration",conditionsText:"Electronic warfare is a sensitive field. Whether a project is permissible depends on jurisdiction, permissions and its impact on civilian communications. Review by qualified legal advisers and relevant authorities is essential before decisions are made.",top:"Back to top ↑",
+    contactKicker:"CONTACT",contactTitle:"Have a challenge in mind?",contactText:"Message us on Telegram to discuss an idea, a research challenge or a joint pilot.",write:"Message on Telegram"
   }
 };
 let language = "ru";
