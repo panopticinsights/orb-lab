@@ -23,3 +23,6 @@ a.product-tile:hover{transform:translateY(-2px);box-shadow:0 10px 28px #10191d14
 .product-tile.muted{opacity:.82}
 @media(max-width:950px){.products-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.steps-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}}
 @media(max-width:700px){.product-hero-inner.single{min-height:0}.format-grid,.products-grid,.steps-grid{grid-template-columns:1fr}.format-card{padding:18px}.format-card h3{font-size:22px}.step p{max-width:none}}
+
+.format-card-media{margin:-4px -4px 6px;border-radius:6px;overflow:hidden;background:#dfe3db;aspect-ratio:16/9}
+.format-card-media img{width:100%;height:100%;object-fit:cover;display:block}
